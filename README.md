@@ -97,3 +97,14 @@ MahaSahayak-AI/
 - [ ] FastAPI server starts locally.
 - [ ] `/health` returns `{"status":"ok"}`.
 - [ ] Git repository is initialized and the first commit is created.
+
+## Git branches and environments
+
+See [docs/git-and-environments.md](docs/git-and-environments.md) for the branch strategy (`develop` → `staging` → `main`), pull-request promotion flow, local branch commands, and the CI workflow.
+
+Run local automated tests with:
+
+```powershell
+pip install -r requirements-dev.txt
+python -m pytest -q
+```
