@@ -10,7 +10,7 @@ There is a need for accessible, multilingual, source-grounded guidance that help
 MahaSahayak AI is a web-based assistant that retrieves verified scheme information, asks relevant questions, applies transparent eligibility rules, explains document requirements, checks development/sample documents, guides users through official portal steps, and prepares understandable status notifications.
 
 ## Primary users
-- Individual farmers
+-
 - Farmer groups
 - First-time applicants
 - Existing applicants seeking guidance
@@ -25,3 +25,4 @@ Demonstrate one end-to-end farmer guidance journey using a small verified scheme
 - Automated final application submission
 - Claims of live application status without authorized access
 - Processing real identity or bank documents during development
+ Individual farmers
