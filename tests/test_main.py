@@ -11,7 +11,7 @@ def test_home_endpoint_returns_project_message() -> None:
     assert response.status_code == 200
     body = response.json()
     assert body["message"] == "Welcome to MahaSahayak AI"
-    assert body["project_stage"] == "Day 1 - foundation"
+    assert body["project_stage"] == "MAHA-003 - FastAPI database integration"
 
 
 def test_health_endpoint_returns_ok() -> None:
